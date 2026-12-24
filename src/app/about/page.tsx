@@ -5,9 +5,9 @@ export const metadata: Metadata = { title: "About" };
 export default function AboutPage() {
   return (
     <div className="max-w-prose space-y-8">
-      <h1 className="text-xl font-bold">About Workly</h1>
+      <h1 className="text-xl font-bold">About Jobspecs</h1>
       <Section title="Why it exists">
-        <p>Many remote jobs only hire in a few countries, and many junior jobs ask for years of experience. Workly helps you see that before you spend time applying.</p>
+        <p>Many remote jobs only hire in a few countries, and many junior jobs ask for years of experience. Jobspecs helps you see that before you spend time applying.</p>
       </Section>
       <Section title="What the labels mean">
         <ul className="list-disc space-y-1 pl-5">

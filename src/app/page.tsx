@@ -33,7 +33,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section aria-label="What Workly checks" className="grid gap-6 border-t pt-8 sm:grid-cols-3">
+      <section aria-label="What Jobspecs checks" className="grid gap-6 border-t pt-8 sm:grid-cols-3">
         {CHECKS.map(([title, text]) => (
           <div key={title} className="space-y-1">
             <h2 className="font-semibold">{title}</h2>

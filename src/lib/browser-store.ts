@@ -6,9 +6,9 @@ export const STATUSES = ["saved", "applied", "interview", "offer", "closed"] as 
 export type Status = (typeof STATUSES)[number];
 export type SavedJob = { id: string; title: string; company: string; applyUrl: string; status: Status; savedAt: number; expiresAt: number };
 
-const JOBS = "workly.saved.v1";
-const COUNTRY = "workly.country";
-const EVENT = "workly:storage";
+const JOBS = "jobspecs.saved.v1";
+const COUNTRY = "jobspecs.country";
+const EVENT = "jobspecs:storage";
 
 function read(key: string): string {
   try {

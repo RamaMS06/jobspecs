@@ -1,6 +1,8 @@
-# Workly plan
+# Jobspecs plan
 
 **Remote jobs you can really get, with little experience, from your country.**
+
+**The name:** "specs" means glasses, like the logo, and the details of a job.
 
 ## Who it is for
 
@@ -9,7 +11,7 @@ Fresh graduates and remote workers anywhere in the world. Two things waste their
 1. A job says "remote", but only accepts people in certain countries.
 2. A job says "entry-level", but the post asks for years of experience.
 
-Workly checks both before you click Apply.
+Jobspecs checks both before you click Apply.
 
 ## How it works
 
@@ -40,7 +42,7 @@ Tested on 2026-12-24:
 
 So version one uses Himalayas only. `src/lib/himalayas.ts` is the only file that knows its format; a second source would be another file returning the same `Job` type.
 
-**Main risk:** without an API key, a search Himalayas has not cached can take more than a minute. It does finish on their side, so the next try is fast. We cache searches for an hour, stop waiting after 20 seconds, and retry automatically. A free API key gives higher limits and is needed before sharing the site widely.
+**Main risk:** without an API key, a search Himalayas has not cached can take more than a minute. Later tries are often fast once they have cached it, but not always. We cache searches for an hour, stop waiting after 20 seconds, and retry automatically. A free API key gives higher limits and is needed before sharing the site widely.
 
 ## Design system
 

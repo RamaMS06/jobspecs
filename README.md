@@ -1,4 +1,4 @@
-# Workly
+# Jobspecs
 
 Remote jobs you can really get, with little experience, from your country.
 
@@ -28,4 +28,4 @@ npm run build
 
 See [PLAN.md](PLAN.md) for the product plan, job data rules and design system.
 
-Jobs come from [Himalayas](https://himalayas.app). The first Workly was a [Flutter app](https://github.com/RamaMS06/find-jobs-app).
+Jobs come from [Himalayas](https://himalayas.app). Jobspecs began as [Workly, a Flutter app](https://github.com/RamaMS06/find-jobs-app).

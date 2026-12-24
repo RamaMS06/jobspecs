@@ -8,7 +8,7 @@ import "./globals.css";
 const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Workly · Remote jobs you can really get", template: "%s · Workly" },
+  title: { default: "Jobspecs · Remote jobs you can really get", template: "%s · Jobspecs" },
   description: "Remote jobs for new graduates and remote workers. See if a job is open to your country before you apply.",
 };
 
@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="border-b">
           <div className="mx-auto flex h-16 max-w-5xl items-center gap-1 px-4">
             <Link href="/" className="mr-auto flex items-center gap-2 text-lg font-semibold">
-              <LogoTile compact className="size-9 rounded-lg" /> Workly
+              <LogoTile compact className="size-9 rounded-lg" /> Jobspecs
             </Link>
             <nav aria-label="Main" className="flex">
               <Link href="/saved" className={navLink}>My jobs</Link>
