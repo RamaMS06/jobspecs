@@ -1,0 +1,122 @@
+/* Direction A, "Ink & Vermilion". Every text/background pair below was checked against WCAG AA (2026-10-26). */
+
+/* Primitives. Each becomes a utility (bg-ink-100, text-brand-600). Components should prefer the semantic names below. */
+@theme static {
+  /* Neutrals tinted toward blue-grey (hue 250) instead of pure grey. */
+  --color-ink-50: oklch(98.5% 0.004 250);
+  --color-ink-100: oklch(96.5% 0.01 250);
+  --color-ink-200: oklch(92% 0.01 250);
+  --color-ink-300: oklch(86% 0.01 250);
+  --color-ink-400: oklch(71% 0.01 250);
+  --color-ink-500: oklch(55% 0.01 250);
+  --color-ink-600: oklch(46% 0.01 250);
+  --color-ink-700: oklch(37% 0.01 250);
+  --color-ink-800: oklch(27% 0.01 250);
+  --color-ink-900: oklch(20.5% 0.01 250);
+  --color-ink-950: oklch(14.5% 0.01 250);
+
+  /* Vermilion. 600 is the light-mode button and link color (5.1:1 on ink-50); 400 is the dark-mode one (7.2:1 on ink-950). */
+  --color-brand-50: oklch(97% 0.012 33);
+  --color-brand-100: oklch(94% 0.028 33);
+  --color-brand-200: oklch(88% 0.055 33);
+  --color-brand-300: oklch(80% 0.11 33);
+  --color-brand-400: oklch(71% 0.17 33);
+  --color-brand-500: oklch(63% 0.19 33);
+  --color-brand-600: oklch(55% 0.19 33);
+  --color-brand-700: oklch(47% 0.17 33);
+  --color-brand-800: oklch(39% 0.14 33);
+  --color-brand-900: oklch(31% 0.11 33);
+  --color-brand-950: oklch(24% 0.07 33);
+}
+
+/* Semantic tokens. These keep shadcn's names because the generated components read them. Note that --accent is shadcn's hover background, not the brand color. */
+:root {
+  --background: var(--color-ink-50);
+  --foreground: var(--color-ink-950);
+  --card: var(--color-ink-50);
+  --card-foreground: var(--color-ink-950);
+  --popover: var(--color-ink-50);
+  --popover-foreground: var(--color-ink-950);
+  --primary: var(--color-brand-600);
+  --primary-foreground: var(--color-ink-50);
+  --secondary: var(--color-ink-100);
+  --secondary-foreground: var(--color-ink-900);
+  --muted: var(--color-ink-100);
+  --muted-foreground: var(--color-ink-600);
+  --accent: var(--color-ink-100);
+  --accent-foreground: var(--color-ink-900);
+  --destructive: oklch(50% 0.18 15);
+  --border: var(--color-ink-200);
+  --input: var(--color-ink-200);
+  --ring: var(--color-brand-500);
+  --sidebar: var(--color-ink-100);
+  --sidebar-foreground: var(--color-ink-950);
+  --sidebar-primary: var(--color-brand-600);
+  --sidebar-primary-foreground: var(--color-ink-50);
+  --sidebar-accent: var(--color-ink-200);
+  --sidebar-accent-foreground: var(--color-ink-950);
+  --sidebar-border: var(--color-ink-200);
+  --sidebar-ring: var(--color-brand-500);
+}
+
+/* Dark is "Espresso": warm brown-black, cream text, terracotta. Pairs checked against WCAG AA (2026-10-27).
+   Set by the .dark class on <html> (theme switch in the header), not the OS directly. */
+:root { color-scheme: light; }
+.dark {
+  color-scheme: dark;
+  --background: #1d1b17;
+  --foreground: #f1ece2;
+  --card: #26231e;
+  --card-foreground: #f1ece2;
+  --popover: #26231e;
+  --popover-foreground: #f1ece2;
+  --primary: #e3906f;
+  --primary-foreground: #1d1b17;
+  --secondary: #2f2b25;
+  --secondary-foreground: #f1ece2;
+  --muted: #2f2b25;
+  --muted-foreground: #aca597;
+  --accent: #2b2822;
+  --accent-foreground: #f1ece2;
+  --destructive: oklch(70% 0.17 15);
+  --border: #35312a;
+  --input: #403b33;
+  --ring: #e3906f;
+  --sidebar: #171512;
+  --sidebar-foreground: #f1ece2;
+  --sidebar-primary: #e3906f;
+  --sidebar-primary-foreground: #1d1b17;
+  --sidebar-accent: #2b2822;
+  --sidebar-accent-foreground: #f1ece2;
+  --sidebar-border: #35312a;
+  --sidebar-ring: #e3906f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}

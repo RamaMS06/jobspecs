@@ -1,0 +1,25 @@
+/* "Can I apply?" labels. Text on its own background is checked against WCAG AA in tokens.test.ts. */
+:root {
+  --open: #14603a;
+  --open-bg: #dff3e6;
+  --check: #7a4a00;
+  --check-bg: #fcefd0;
+  --closed: #4a5058;
+  --closed-bg: #e6e9ed;
+}
+.dark {
+  --open: #9fd8b4;
+  --open-bg: #1f3a2a;
+  --check: #f4c869;
+  --check-bg: #40311a;
+  --closed: #c4bdaf;
+  --closed-bg: #35312a;
+}
+@theme inline {
+  --color-open: var(--open);
+  --color-open-bg: var(--open-bg);
+  --color-check: var(--check);
+  --color-check-bg: var(--check-bg);
+  --color-closed: var(--closed);
+  --color-closed-bg: var(--closed-bg);
+}

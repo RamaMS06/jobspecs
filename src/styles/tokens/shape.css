@@ -1,0 +1,17 @@
+/* Spacing uses Tailwind's 4px steps. Durations use utilities directly: duration-120 for hovers, duration-200 for UI changes, duration-300 for the sidebar. */
+@theme {
+  /* Each radius has its own job: sm for tags and code, md for small controls, lg for buttons and inputs, xl for cards, bubbles and the composer, 2xl for large panels. */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 14px;
+  --radius-2xl: 20px;
+
+  /* Shadows use a blue-ink tint instead of grey, with at most three levels. */
+  --shadow-sm: 0 1px 2px oklch(25% 0.04 250 / 0.1);
+  --shadow-md: 0 4px 12px -2px oklch(25% 0.04 250 / 0.14), 0 2px 4px oklch(25% 0.04 250 / 0.06);
+  --shadow-lg: 0 18px 40px -10px oklch(25% 0.04 250 / 0.24);
+
+  /* Overrides Tailwind's ease-out, so every ease-out utility uses this curve. */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

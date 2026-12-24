@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "../styles/tokens/color.css";
+@import "../styles/tokens/typography.css";
+@import "../styles/tokens/shape.css";
+@import "../styles/tokens/status.css";
+
+/* .dark on <html> is set before paint by the script in layout.tsx and flipped by the header switch. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  :where(a, summary, select, input):focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+@layer components {
+  .field {
+    @apply h-11 w-full min-w-0 rounded-lg border border-input bg-card px-3 text-base text-foreground;
+  }
+  .text-link {
+    @apply font-medium text-primary underline underline-offset-4;
+  }
+  /* The employer's own HTML, after sanitizing. */
+  .post {
+    @apply max-w-prose space-y-3 leading-relaxed wrap-anywhere;
+  }
+  .post :is(h3, h4) {
+    @apply mt-6 font-semibold;
+  }
+  .post ul {
+    @apply list-disc space-y-1 pl-5;
+  }
+  .post ol {
+    @apply list-decimal space-y-1 pl-5;
+  }
+  .post a {
+    @apply text-primary underline underline-offset-4;
+  }
+}
